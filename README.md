@@ -4,29 +4,6 @@
 
 A sophisticated multi-agent AI system built with React frontend and Python backend, featuring specialized AI agents for various tasks including coding, finance, news, real estate, travel, image generation, and shopping assistance.
 
-## 🌍 Travel Agent Demo
-
-Check out a short video demo of the Travel Agent in action:
-https://youtu.be/dLcbg4htcJ8
-
-## 🏡 Real Estate Agent Demo
-
-Watch a quick demo of the Real Estate Agent in action:
-https://youtu.be/yrBJ0CRmyEU
-
-## 🎮 Games Agent Demo
-
-Watch a quick demo of the Games Agent in action:
-https://youtu.be/w6gwGUEF7i0
-
-## Agent-switching System Demo
-
-Watch a quick demo of the new powerful agent-switching system in action:
-https://youtu.be/Z1i5hmBJz-I
-
-Watch a quick demo of the (Agent Mode) coding Agent in action:
-https://youtu.be/j2UX84jdfz8
-
 ## ✨ Features
 
 ### 🤖 Specialized AI Agents
@@ -79,8 +56,8 @@ https://youtu.be/j2UX84jdfz8
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/wiss84/robots-ai.git
-   cd robots-ai
+   git clone https://github.com/saaye218-sun/Multi-Agent-Assistant-RAG-LangChain.git
+   cd Multi-Agent-Assistant-RAG-LangChain
    ```
 
 2. **Create and activate conda environment**
@@ -301,160 +278,10 @@ Once the backend is running, visit:
 - **Swagger UI**: `http://localhost:8000/docs`
 - **ReDoc**: `http://localhost:8000/redoc`
 
-## 🤝 Contributing
-
-We welcome contributions to Robots-AI! Whether you want to add new agents, improve existing features, or fix bugs, your help is appreciated.
-
-### 🚀 How to Contribute
-
-#### 1. **Fork the Repository**
-```bash
-# Click "Fork" button on GitHub, then clone your fork
-git clone https://github.com/YOUR_USERNAME/robots-ai.git
-cd robots-ai
-```
-
-#### 2. **Set Up Development Environment**
-```bash
-# Create and activate conda environment
-conda create -n robots_app python=3.11 nodejs
-conda activate robots_app
-
-# Install backend dependencies
-cd robots_backend
-pip install -r requirements.txt
-
-# Install frontend dependencies
-cd ../robots_frontend
-npm install
-```
-
-#### 3. **Create a Feature Branch**
-```bash
-git checkout -b feature/your-feature-name
-# or
-git checkout -b fix/bug-description
-```
-
-#### 4. **Make Your Changes**
-- **Backend**: Add new agents in `robots_backend/agent_*.py`
-- **Frontend**: Update components in `robots_frontend/src/components/`
-- **Documentation**: Update README files as needed
-
-#### 5. **Test Your Changes**
-```bash
-# Test backend
-cd robots_backend
-uvicorn main:app --reload --host 0.0.0.0 --port 8000 --log-level debug
-
-# Test frontend
-cd robots_frontend
-npm run dev
-```
-
-#### 6. **Commit and Push**
-```bash
-git add .
-git commit -m "Add: brief description of your changes"
-git push origin feature/your-feature-name
-```
-
-#### 7. **Open a Pull Request**
-- Go to your fork on GitHub
-- Click "New Pull Request"
-- Describe your changes clearly
-
-### 🎯 Areas for Contribution
-
-#### **New AI Agents**
-- Add specialized agents for different domains
-- Implement new tools and capabilities
-- Create agent-specific system prompts
-
-#### **Frontend Improvements**
-- Add new UI components
-- Improve user experience
-- Add new features (themes, settings, etc.)
-
-#### **Backend Enhancements**
-- Add new API endpoints
-- Improve file processing
-- Add new integrations
-
-#### **Documentation**
-- Improve README files
-- Add code comments
-- Create tutorials
-
-#### **Bug Fixes**
-- Fix reported issues
-- Improve error handling
-- Performance optimizations
-
-### 📋 Contribution Guidelines
-
-#### **Code Style**
-- **Python**: Follow PEP 8 guidelines
-- **TypeScript**: Use consistent formatting
-- **Comments**: Add clear comments for complex logic
-
-#### **Commit Messages**
-```bash
-# Good commit messages
-git commit -m "Add: new finance analysis agent"
-git commit -m "Fix: resolve CORS issue in file upload"
-git commit -m "Update: improve agent response formatting"
-```
-
-#### **Pull Request Template**
-When creating a PR, include:
-- **Description** of what you changed
-- **Testing** you performed
-- **Screenshots** (if UI changes)
-- **Related issues** (if any)
-
-### 🏷️ Issue Labels
-
-- `enhancement` - New features
-- `bug` - Bug fixes
-- `documentation` - Documentation updates
-- `good first issue` - Good for beginners
-- `help wanted` - Looking for contributors
-
-### 🎉 Recognition
-
-Contributors will be:
-- **Listed** in the README
-- **Mentioned** in release notes
-- **Credited** in the project
-
-### 📞 Need Help?
-
-- **Questions**: Open a GitHub issue
-- **Discussions**: Use GitHub Discussions
-- **Email**: wissammetawee84@outlook.com
-
-**Thank you for contributing to Robots-AI!** 🚀
 
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 📚 Citation
-
-If you use this project in your research or work, please cite it as:
-
-```bibtex
-@software{robots_ai_2025,
-  title={Robots-AI: Multi-Agent AI Assistant Platform},
-  author={Wissam Metawee},
-  year={2025},
-  url={https://github.com/wiss84/robots-ai},
-  license={MIT}
-}
-```
-
-Or simply include a link to this repository in your acknowledgments.
 
 ## 🙏 Acknowledgments
 
@@ -469,16 +296,9 @@ Or simply include a link to this repository in your acknowledgments.
 - [React](https://reactjs.org/) for the frontend framework
 - [FastAPI](https://fastapi.tiangolo.com/) for the backend framework
 
-## 📞 Support
-
-- **Issues**: [GitHub Issues](https://github.com/wiss84/robots-ai/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/wiss84/robots-ai/discussions)
-- **Email**: wissammetawee84@outlook.com
 
 ## 🔄 Version History
 
 - **v1.0.0** - Initial release with 7 specialized agents
-
-**Made with ❤️ by [Wissam Metawee]**
 
 *Transform your workflow with intelligent AI agents!* 
